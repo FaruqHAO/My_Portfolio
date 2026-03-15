@@ -1,0 +1,16 @@
+packages:
+  "framer-motion": "For page transitions, scroll reveals, and micro-interactions"
+  "jspdf": "For generating the downloadable resume PDF"
+  "lucide-react": "For UI icons across the portfolio"
+  "clsx": "For conditional class name joining"
+  "tailwind-merge": "For merging Tailwind classes safely"
+  "@radix-ui/react-toast": "For showing toast notifications on actions like PDF download or form submission"
+
+images:
+  - path: "artifacts/portfolio/public/images/hero-bg.png"
+    description: "Dark, moody abstract gradient background in deep indigo and cyan tones with subtle glowing light leaks, perfect for a sleek developer portfolio"
+    aspect_ratio: "16:9"
+
+notes:
+  - The portfolio is a frontend-only single page application with smooth scrolling.
+  - Resume PDF generation is handled entirely client-side using jsPDF.

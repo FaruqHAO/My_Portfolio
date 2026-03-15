@@ -91,6 +91,20 @@ Generated Zod schemas from the OpenAPI spec (e.g. `HealthCheckResponse`). Used b
 
 Generated React Query hooks and fetch client from the OpenAPI spec (e.g. `useHealthCheck`, `healthCheck`).
 
+### `artifacts/portfolio` (`@workspace/portfolio`)
+
+Job-seeking portfolio website — a single-page React + Vite app with dark professional theme. Frontend-only (no backend API).
+
+- Entry: `src/App.tsx` — routes via wouter
+- Pages: `src/pages/Home.tsx` — main portfolio page with all sections
+- Components: `src/components/` — Navbar, Hero, About, Experience, Skills, Contact, Footer
+- CV Data: `src/lib/cv-data.ts` — all personal info, work experience, and skills data
+- PDF Generator: `src/lib/pdf-generator.ts` — generates downloadable resume PDF using jsPDF
+- Theme: `src/index.css` — dark mode professional theme with CSS variables
+- Fonts: Inter (body) + Outfit (headings/display)
+- Key packages: framer-motion, jspdf, lucide-react, tailwind-merge
+- `pnpm --filter @workspace/portfolio run dev` — dev server
+
 ### `scripts` (`@workspace/scripts`)
 
 Utility scripts package. Each script is a `.ts` file in `src/` with a corresponding npm script in `package.json`. Run scripts via `pnpm --filter @workspace/scripts run <script>`. Scripts can import any workspace package (e.g., `@workspace/db`) by adding it as a dependency in `scripts/package.json`.
