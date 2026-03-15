@@ -1,3 +1,38 @@
+export const projects = [
+  {
+    title: "EHJZ Platform",
+    description: "Core platform including mobile apps, admin dashboards, and partner portals. Features JWT auth, payment workflows, order management, and medical center integrations.",
+    tech: ["React Native", "Next.js", ".NET 8", "MongoDB", "PostgreSQL", "Docker"],
+    liveUrl: "",
+    githubUrl: "",
+    type: "mobile" as const,
+  },
+  {
+    title: "Real-time Chat App",
+    description: "Mobile chat application with real-time messaging features built using ZegoCloud. Supports multi-user rooms and instant message delivery.",
+    tech: ["Kotlin", "Java", "ZegoCloud", "Firebase"],
+    liveUrl: "",
+    githubUrl: "",
+    type: "mobile" as const,
+  },
+  {
+    title: "Enterprise Web Application",
+    description: "Secure, scalable web app with multi-role access control, Azure AD integration, and CI/CD pipelines. Achieved 45% faster loading speed.",
+    tech: [".NET Core", "Blazor", "Azure", "PostgreSQL"],
+    liveUrl: "",
+    githubUrl: "",
+    type: "web" as const,
+  },
+  {
+    title: "Scholar Indexing Portal",
+    description: "Dynamic web application with REST API integrations, payment gateway processing, social login, and multi-platform support.",
+    tech: ["PHP", "Laravel", "Python", "Django", "PostgreSQL"],
+    liveUrl: "",
+    githubUrl: "",
+    type: "web" as const,
+  },
+];
+
 export const personalInfo = {
   name: "Your Name",
   title: "Senior Full Stack Developer",
