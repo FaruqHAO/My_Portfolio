@@ -52,7 +52,7 @@ export function Hero() {
           >
             Hi, I'm <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent animate-gradient">{personalInfo.name}</span>
             <br />
-            {personalInfo.title}.
+            Results-driven Full Stack Developer.
           </motion.h1>
 
           <motion.div
