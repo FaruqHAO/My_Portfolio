@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 810" role="img" aria-labelledby="title desc">
+  <title id="title">Baosat residential 3D tower showcase</title>
+  <desc id="desc">Architectural illustration of a contemporary residential tower against a linen and navy architectural backdrop with amber accents.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f3ea"/>
+      <stop offset="1" stop-color="#e6e0d4"/>
+    </linearGradient>
+    <linearGradient id="tower" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#294766"/>
+      <stop offset="1" stop-color="#10263e"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9edf0"/>
+      <stop offset="1" stop-color="#9fb0bf"/>
+    </linearGradient>
+    <pattern id="windows" width="54" height="48" patternUnits="userSpaceOnUse">
+      <rect x="8" y="7" width="32" height="28" rx="2" fill="url(#glass)" opacity=".92"/>
+      <path d="M24 7v28M8 21h32" stroke="#294766" stroke-width="2" opacity=".48"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1440" height="810" fill="url(#sky)"/>
+  <circle cx="1160" cy="150" r="110" fill="#d89b32" opacity=".14"/>
+  <path d="M0 600 310 470l260 105 270-190 300 175 300-125v375H0Z" fill="#d7d1c5" opacity=".55"/>
+  <path d="M0 680 320 560l280 105 270-130 290 105 280-80v250H0Z" fill="#c7c2b8" opacity=".42"/>
+  <ellipse cx="735" cy="725" rx="330" ry="35" fill="#142b43" opacity=".2" filter="url(#shadow)"/>
+  <g transform="translate(440 86)">
+    <path d="M145 92 370 20l235 76v520l-235 84-225-80Z" fill="url(#tower)" stroke="#0f243a" stroke-width="5"/>
+    <path d="M370 20 605 96v520l-235 84Z" fill="#1a3652"/>
+    <path d="M145 92 370 20v604l-225-80Z" fill="#294766"/>
+    <path d="M165 115 350 55v535l-185-66Z" fill="url(#windows)" opacity=".96"/>
+    <path d="M390 55 584 118v474l-194 66Z" fill="url(#windows)" opacity=".88"/>
+    <path d="M145 92 370 20l235 76-235 78Z" fill="#49657c"/>
+    <path d="m370 20 235 76-235 78Z" fill="#304c68"/>
+    <path d="M145 92v520l-38-14V78Z" fill="#10263e"/>
+    <path d="M605 96v520l-28 9V107Z" fill="#0d2136"/>
+    <path d="M145 612 370 692l235-76-235 90Z" fill="#0c2034"/>
+    <path d="M350 28h40v658h-40Z" fill="#d89b32" opacity=".92"/>
+    <path d="M155 250 350 315M155 380 350 445M390 315l194-64M390 445l194-64" stroke="#d89b32" stroke-width="5" opacity=".6"/>
+    <path d="M180 82 370 20l195 63" fill="none" stroke="#f5f1e8" stroke-width="7" opacity=".8"/>
+  </g>
+  <g fill="#142b43" opacity=".8">
+    <path d="M270 676h20v-76h-20zM256 600h48l-24-35z"/>
+    <path d="M1120 690h18v-65h-18zM1106 625h46l-23-34z"/>
+    <path d="M1040 700h14v-48h-14zM1028 652h38l-19-27z"/>
+  </g>
+  <rect x="80" y="72" width="260" height="6" rx="3" fill="#d89b32"/>
+  <text x="80" y="125" fill="#142b43" font-family="Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="2">BAOSAT</text>
+  <text x="80" y="166" fill="#536579" font-family="Arial, sans-serif" font-size="19" letter-spacing="4">RESIDENTIAL TOWER SHOWCASE</text>
+  <text x="80" y="744" fill="#142b43" font-family="Arial, sans-serif" font-size="18" letter-spacing="3">INTERACTIVE 3D EXPERIENCE</text>
+  <path d="M80 765h1280" stroke="#d89b32" stroke-width="2" opacity=".8"/>
+</svg>
