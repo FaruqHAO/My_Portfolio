@@ -22,84 +22,60 @@
 
   --animate-gradient: gradient 8s linear infinite;
   --animate-float: float 6s ease-in-out infinite;
-  
+
   @keyframes gradient {
-    0%, 100% {
-      background-position: 0% 50%;
-    }
-    50% {
-      background-position: 100% 50%;
-    }
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
   }
-  
+
   @keyframes float {
-    0% {
-      transform: translateY(0px);
-    }
-    50% {
-      transform: translateY(-10px);
-    }
-    100% {
-      transform: translateY(0px);
-    }
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
   }
 }
 
 :root {
-  /* Dark Mode Default Theme for Professional Developer Portfolio */
-  --background: 240 10% 4%;
-  --foreground: 0 0% 98%;
-  
-  --primary: 175 84% 32%; /* Deep Cyan / Teal */
-  --primary-foreground: 0 0% 100%;
-  
-  --secondary: 240 10% 12%;
-  --secondary-foreground: 0 0% 98%;
-  
-  --muted: 240 10% 9%;
-  --muted-foreground: 240 5% 65%;
-  
-  --accent: 262 83% 58%; /* Purple */
-  --accent-foreground: 0 0% 100%;
-  
-  --border: 240 10% 12%;
-  --ring: 175 84% 32%;
-  
-  --card: 240 10% 6%;
-  --card-foreground: 0 0% 98%;
+  /* Linen 60% · Navy 30% · Amber 10% */
+  --background: 40 35% 95%;
+  --foreground: 215 42% 16%;
+
+  --primary: 214 48% 24%;
+  --primary-foreground: 40 40% 97%;
+
+  --secondary: 40 25% 89%;
+  --secondary-foreground: 215 42% 18%;
+
+  --muted: 40 22% 91%;
+  --muted-foreground: 215 16% 40%;
+
+  --accent: 39 76% 52%;
+  --accent-foreground: 215 42% 15%;
+
+  --border: 40 17% 81%;
+  --ring: 214 48% 24%;
+
+  --card: 40 40% 98%;
+  --card-foreground: 215 42% 16%;
 }
 
 @layer base {
-  html {
-    scroll-behavior: smooth;
-  }
+  html { scroll-behavior: smooth; }
   body {
-    @apply bg-background text-foreground antialiased font-sans selection:bg-primary/30 selection:text-primary-foreground;
+    @apply bg-background text-foreground antialiased font-sans selection:bg-primary/20 selection:text-foreground;
     overflow-x: hidden;
   }
-
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
     @apply font-bold tracking-tight;
   }
 }
 
-/* Custom Scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
-}
-::-webkit-scrollbar-track {
-  background: hsl(var(--background));
-}
-::-webkit-scrollbar-thumb {
-  background: hsl(var(--muted));
-  border-radius: 4px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: hsl(var(--primary) / 0.5);
-}
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: hsl(var(--background)); }
+::-webkit-scrollbar-thumb { background: hsl(var(--secondary)); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: hsl(var(--primary) / 0.5); }
 
-/* Glass effect utilities */
 .glass {
-  @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-xl;
+  @apply bg-card/80 backdrop-blur-md border border-border shadow-xl;
 }
