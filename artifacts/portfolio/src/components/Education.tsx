@@ -1,19 +1,7 @@
 import { motion } from "framer-motion";
-import { GraduationCap, Award } from "lucide-react";
+import { GraduationCap, Award, BookOpen } from "lucide-react";
 import { Badge } from "./ui/badge";
-
-const educationData = [
-  {
-    degree: "Your Degree",
-    institution: "Your University",
-    period: "Year – Year",
-    description: "Update with your education details.",
-  },
-];
-
-const certifications = [
-  "Add your certifications here",
-];
+import { certifications, education, training } from "@/lib/cv-data";
 
 export function Education() {
   return (
@@ -38,19 +26,19 @@ export function Education() {
               Education
             </h3>
             <div className="space-y-6">
-              {educationData.map((edu, idx) => (
+              {education.map((item, idx) => (
                 <motion.div
-                  key={idx}
+                  key={item.degree}
                   initial={{ opacity: 0, x: -20 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: idx * 0.1 }}
                   className="bg-card border border-border rounded-2xl p-6 hover:border-primary/30 transition-colors"
                 >
-                  <h4 className="text-lg font-bold text-foreground">{edu.degree}</h4>
-                  <p className="text-primary font-medium mt-1">{edu.institution}</p>
-                  <p className="text-sm text-muted-foreground mt-2">{edu.period}</p>
-                  <p className="text-muted-foreground mt-3 leading-relaxed">{edu.description}</p>
+                  <h4 className="text-lg font-bold text-foreground">{item.degree}</h4>
+                  <p className="text-primary font-medium mt-1">{item.institution}</p>
+                  <p className="text-sm text-muted-foreground mt-2">{item.period}</p>
+                  {item.description && <p className="text-muted-foreground mt-3 leading-relaxed">{item.description}</p>}
                 </motion.div>
               ))}
             </div>
@@ -64,25 +52,29 @@ export function Education() {
               Certifications
             </h3>
             <div className="space-y-4">
-              {certifications.map((cert, idx) => (
+              {certifications.map((cert) => (
                 <motion.div
-                  key={idx}
+                  key={cert}
                   initial={{ opacity: 0, x: 20 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
-                  transition={{ delay: idx * 0.1 }}
                   className="flex items-center gap-4 p-4 bg-card border border-border rounded-2xl hover:border-primary/30 transition-colors"
                 >
                   <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
                     <Award className="w-5 h-5 text-primary" />
                   </div>
-                  <Badge variant="secondary" className="text-sm py-1.5 px-3">{cert}</Badge>
+                  <Badge variant="secondary" className="text-sm py-1.5 px-3 whitespace-normal">{cert}</Badge>
                 </motion.div>
               ))}
             </div>
-            <p className="text-sm text-muted-foreground mt-6 italic">
-              Update this section with your education and certification details.
-            </p>
+
+            <h3 className="text-lg font-bold mt-10 mb-4 flex items-center gap-3">
+              <BookOpen className="w-5 h-5 text-primary" />
+              Training
+            </h3>
+            <ul className="space-y-3 text-muted-foreground">
+              {training.map((item) => <li key={item} className="leading-relaxed">• {item}</li>)}
+            </ul>
           </div>
         </div>
       </div>
